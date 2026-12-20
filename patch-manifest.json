@@ -1,15 +1,15 @@
 {
   "fromVersion": "0.5.34",
-  "toVersion": "0.5.35",
+  "toVersion": "0.5.36",
   "shellChanged": false,
   "patchUrl": "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main",
-  "patchSha256": "9d787f973c96bbe9ed5806f15dd2fa82a35048d37805dd9a398a00beef6a4134",
-  "patchSize": 302452,
+  "patchSha256": "000409a19345d4408535b9c8ba33405dd3206a8658dccf75afde291ee966c8d9",
+  "patchSize": 345843,
   "files": [
     {
       "path": "preview/index.html",
-      "sha256": "51a53a1d5ec27b88695f824d7b1e1cd58c05e278b4ace607bd73e681e45617fc",
-      "size": 702999
+      "sha256": "dff298e831440bf33f885d6e18b970ba6c9689ed39b15d78f8d65396f466e6d4",
+      "size": 759983
     },
     {
       "path": "preview/patch-updater.js",
@@ -18,22 +18,22 @@
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "cba7251cbdb7c1ca594a98db30df3229a4b6f821ac8bc3addc11ab62807a67d2",
-      "size": 12384
+      "sha256": "0e5c530d97c6f724079a9594a0e7575a3b4114e9cf60f3a3ce945b2c489ac33c",
+      "size": 12385
     },
     {
       "path": "preview/v22_perf.js",
-      "sha256": "7bf483478211a074279267996c47247362cc78c677eff7d3cae03d504d08a5f2",
+      "sha256": "4103b7adebcb421d8f33f9d23eae5452893204845095a63eb054b0dbf12c04d7",
       "size": 8420
     },
     {
       "path": "preview/v67_fps.js",
-      "sha256": "94d909be8e51bc6df738e2a990b627462d748e505efbbdbd6ea8e4605c453e42",
+      "sha256": "97de833987763d8451bef2a02f01af24f27035f25f4c7508a4a7489ed5b6bf9c",
       "size": 10118
     },
     {
       "path": "preview/v68_loading.js",
-      "sha256": "0be940c9835744e0e51dd63370ce7ec9177799726830d6145d2a3bae90ad18a8",
+      "sha256": "00aadaf72370e5058be5c1bbf759f7cfb9ec60d704e9dc7eaa7592bd35862269",
       "size": 7723
     }
   ]
