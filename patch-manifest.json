@@ -1,35 +1,175 @@
 {
-  "fromVersion": "0.5.35",
-  "toVersion": "0.5.36",
+  "fromVersion": "0.5.36",
+  "toVersion": "0.5.37",
   "shellChanged": false,
   "patchUrl": "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main",
-  "patchSha256": "1f3440d122cf78e293f02696c3ac8c6589bd639a7f76178d3f0662d0c9beb201",
-  "patchSize": 340457,
+  "patchSha256": "ac52cd25b0b14c4ce3e18c6624dc587a330b87b04815b8ac513ffb906d469d60",
+  "patchSize": 2243288,
   "files": [
     {
       "path": "preview/index.html",
-      "sha256": "dff298e831440bf33f885d6e18b970ba6c9689ed39b15d78f8d65396f466e6d4",
-      "size": 759983
+      "sha256": "7770e73271cfab1c2edaffae5823ea6aaf75c3107cd4bf2fb3712ff943e86ab1",
+      "size": 806140
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "0e5c530d97c6f724079a9594a0e7575a3b4114e9cf60f3a3ce945b2c489ac33c",
+      "sha256": "039969e0f80b8b0a1882439a439064ad4bcca515f77bc796b8d536c70cba4b23",
       "size": 12385
     },
     {
+      "path": "preview/v02_features.js",
+      "sha256": "6a2dc814ee665a8e1c01ee7f4938d89438d6a561ff6381e295ef1d3be18539a7",
+      "size": 46537
+    },
+    {
+      "path": "preview/v13_fixes.js",
+      "sha256": "2b7f4acce6e5a77b56052530fa95ac7b82b17b38c7e756489031dc9587be1277",
+      "size": 8951
+    },
+    {
+      "path": "preview/v21_wet.js",
+      "sha256": "fcadcf552854a48e052f15c84e94bb3112416af4303dadaad2c77f43d5a65e94",
+      "size": 9303
+    },
+    {
       "path": "preview/v22_perf.js",
-      "sha256": "4103b7adebcb421d8f33f9d23eae5452893204845095a63eb054b0dbf12c04d7",
+      "sha256": "43d72afc1452be674012723727c851977fa20aff70663c1b2808c5d12408538d",
       "size": 8420
     },
     {
+      "path": "preview/v56_aircraft.js",
+      "sha256": "9769e09960867a68d77d67636e70cdc73ff30f1b75f54b81496e167920f49e0b",
+      "size": 10763
+    },
+    {
       "path": "preview/v67_fps.js",
-      "sha256": "97de833987763d8451bef2a02f01af24f27035f25f4c7508a4a7489ed5b6bf9c",
+      "sha256": "95c17315db872b6ffa0d04b1232e962c74de7a2b3cea3e8449b0f2ff77b25839",
       "size": 10118
     },
     {
       "path": "preview/v68_loading.js",
-      "sha256": "00aadaf72370e5058be5c1bbf759f7cfb9ec60d704e9dc7eaa7592bd35862269",
+      "sha256": "dcd459e5a89db29cedc578fb221448fea179cd5caa3cc26390396dff3051c9b5",
       "size": 7723
+    },
+    {
+      "path": "preview/v71_features.js",
+      "sha256": "83c3850758a8335bf66e4b8f18b34e8e65f9f47aab87d82bbb27fb0b4343d1bc",
+      "size": 22625
+    },
+    {
+      "path": "preview/v72_graphics.js",
+      "sha256": "5baa099d403acb779c9cb9566b7f35ba048433e6ac22ce26385c8fa22d819669",
+      "size": 9185
+    },
+    {
+      "path": "preview/v73_living.js",
+      "sha256": "3e49135ce164ae7b81753bfd5984bd56e9edee00ffc6568c26185efb57807e5a",
+      "size": 9001
+    },
+    {
+      "path": "preview/v74_water.js",
+      "sha256": "acf5821fad0989df980e9cc413ed33e2e2e8d55714c4e7ea0c7ddae97a30b076",
+      "size": 7676
+    },
+    {
+      "path": "preview/v75_ak47_data.js",
+      "sha256": "83721a90cd47836a73100d6443d6f872ae9457fc3ed0043e32158d7af297b434",
+      "size": 96154
+    },
+    {
+      "path": "preview/v75_ammo_data.js",
+      "sha256": "31d45adec30f21f55138bfa49033e73a052a93b5d58101d288bb27504091e606",
+      "size": 57670
+    },
+    {
+      "path": "preview/v75_guns_heli.js",
+      "sha256": "98c7abf460e999a2689d4f49c4d33812b6af7a97ddb40ae8a323d50e8b2608fa",
+      "size": 17810
+    },
+    {
+      "path": "preview/v75_pistol_data.js",
+      "sha256": "69a6dbd624bce827c44413b593c3521074c02ef1647eea1077d3e69e4a30a058",
+      "size": 300908
+    },
+    {
+      "path": "preview/v75_rpg_data.js",
+      "sha256": "10be578c059525b8997d77c0c7f122df5da15522aa6d45c142ffd43620349637",
+      "size": 332853
+    },
+    {
+      "path": "preview/v75_smg_data.js",
+      "sha256": "c1f1890b48d4837f145500c0d181e7d3d622485cc397e3237946746309f77d2a",
+      "size": 67353
+    },
+    {
+      "path": "preview/v75_sniper_data.js",
+      "sha256": "1dd66cad390c95c23f455d413e480d2620165724056613e660c074c9c87a95e8",
+      "size": 180724
+    },
+    {
+      "path": "preview/v76_bikes.js",
+      "sha256": "0f1c2228731e392589dd775caccf5c9c2d24ce36c60d20ed991fcd31e5985006",
+      "size": 6632
+    },
+    {
+      "path": "preview/v76_bmx_data.js",
+      "sha256": "76f4d7eb70cb59c6c59a32a9db38173c0d95509adf5f7219659169dca907ca23",
+      "size": 201609
+    },
+    {
+      "path": "preview/v76_boxer_data.js",
+      "sha256": "caa5afc3df87bf7d66bf7e642d78c4e4fec6e4fec3cc58f88bbeb4a0766cfcf0",
+      "size": 718451
+    },
+    {
+      "path": "preview/v76_citybike_data.js",
+      "sha256": "b6f8c7d0903da5e0f3ec916340aa0dd700fd1dd536e9b41e9b447505d4d45279",
+      "size": 183334
+    },
+    {
+      "path": "preview/v76_dirtbike_data.js",
+      "sha256": "2416b979469f0160b0a412530f651c5dc9809b87d19bac481b849c78bd95cc45",
+      "size": 541714
+    },
+    {
+      "path": "preview/v76_superbike_data.js",
+      "sha256": "f92a97c9fbb6197905b3ef32433d1e82bc040338cf64fbf505ac7b5e8e58941c",
+      "size": 360395
+    },
+    {
+      "path": "preview/vendor/addons/loaders/DRACOLoader.js",
+      "sha256": "7a4a51c694a6c9f983be452cc82b365e69ce08424654e3f245b4115e6efef258",
+      "size": 16781
+    },
+    {
+      "path": "preview/vendor/addons/loaders/GLTFLoader.js",
+      "sha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a",
+      "size": 114739
+    },
+    {
+      "path": "preview/vendor/addons/utils/BufferGeometryUtils.js",
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+      "size": 35539
+    },
+    {
+      "path": "preview/vendor/addons/utils/SkeletonUtils.js",
+      "sha256": "0761b1e003917b215d25dd81439d854b36034b5a57ce84c2cfe3b02428d7b253",
+      "size": 11062
+    },
+    {
+      "path": "preview/vendor/three.core.js",
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+      "size": 1403455
+    },
+    {
+      "path": "preview/vendor/three.module.js",
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+      "size": 603113
+    },
+    {
+      "path": "preview/world_props.js",
+      "sha256": "ce60036ff3c8523107469094df63659e1e29a1f7fda609140f65a2f5714302fd",
+      "size": 37262
     }
   ]
 }
