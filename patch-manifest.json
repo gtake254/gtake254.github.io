@@ -1,10 +1,10 @@
 {
-  "fromVersion": "0.5.37",
-  "toVersion": "0.5.39",
+  "fromVersion": "0.5.38",
+  "toVersion": "0.5.40",
   "shellChanged": false,
   "patchUrl": "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main",
-  "patchSha256": "0a398b4a092514d198bc19a91188be672207cf737fd8246bab322080dde6fd7e",
-  "patchSize": 422627,
+  "patchSha256": "ac057f5d0d9dd7d755836ead2552409ccf932955fbce80ea5fc18227bbb69922",
+  "patchSize": 423431,
   "files": [
     {
       "path": "preview/body_geometry.js",
@@ -18,8 +18,8 @@
     },
     {
       "path": "preview/index.html",
-      "sha256": "90a822b50639c2dbfb430f540bae941bd987b1f2f7fa0c72329d0abbdf8787ee",
-      "size": 810314
+      "sha256": "db272f3ad825d375f9600029cabef62e68dbec0e147fd205c47d0efaa45b1fb1",
+      "size": 811692
     },
     {
       "path": "preview/mixamo_characters.js",
@@ -38,7 +38,7 @@
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "4ca319329aa5aace6f01e2274ded9eb84806e4b56bf76190ab41e5cd28611ac1",
+      "sha256": "11b11ea09795da2cc24b96a55a2d3c4810fad4b2ac66d779328daa10f797573b",
       "size": 13283
     },
     {
@@ -53,43 +53,43 @@
     },
     {
       "path": "preview/v22_perf.js",
-      "sha256": "979c6cfece235bf251e8c33ba5efda1f36e150ef413e3e04f478472bdbbe2c0d",
+      "sha256": "1a7ec75068db1edf516024bc3224d326f7bd6ffc5e29ffdd42fac2032effaf2d",
       "size": 8420
     },
     {
       "path": "preview/v67_fps.js",
-      "sha256": "ac0d221f738a10b3775209c3fd116e53e91ee46aed529a4de5c54064b42e737d",
+      "sha256": "fba9691a4a87f85c4f40f0163c203dd1256622ed3f7b46ede128bcbbf8c37ab4",
       "size": 10118
     },
     {
       "path": "preview/v68_loading.js",
-      "sha256": "656a3a3247b253da332dcdd53cecffea1baeffea6d5689a6af794ee16be1db41",
+      "sha256": "b62b1025141dba1da5775d0e1c432996abd715fe328a1d455d26c81cb4744a7a",
       "size": 8357
     },
     {
       "path": "preview/v71_features.js",
-      "sha256": "4324cc72dca918c95012317a33a39831717f9b16217cd5459f30b2cb446564dd",
+      "sha256": "7561f54344de995eb0fddaf8bcc119c47f3af3b32c52c852ae6f44923fcf1eec",
       "size": 22625
     },
     {
       "path": "preview/v72_graphics.js",
-      "sha256": "356e939a0489217433612b5435ae29baa1f6e310ceb6a51a5dcd8bc4b8da88f5",
+      "sha256": "cffd5785dc231594414085649fd4be0ef0e322b4f874e1c0738740f38c95012c",
       "size": 10987
     },
     {
       "path": "preview/v73_living.js",
-      "sha256": "4e6c33b867fbdc31c8f635c26adbb577f905f971236b75c691b229f84419aaca",
+      "sha256": "6a506e7f34750ff6aa70bb348921805ef99a794fec24e037340555f76d00f7b3",
       "size": 9001
     },
     {
       "path": "preview/v74_water.js",
-      "sha256": "f2d656096656ebea2eba2ded6d04f2a89130c25bff56bde7cec1be5d39c765c3",
+      "sha256": "521151cacdb95151fb0658e20ef4e112b03a31ea30efdcd54a40fd109f583a7d",
       "size": 7676
     },
     {
       "path": "preview/v75_guns_heli.js",
-      "sha256": "6a97ebc28d52bf90fc7a6a36ea0dfd55f1cb37d41ad0ec3c6f7a715d795b3797",
-      "size": 18528
+      "sha256": "5490891c1ca2828fea4902ce8832b9e23a30f93b60ccaa6970a61329ef7f2a7f",
+      "size": 19727
     }
   ]
 }
