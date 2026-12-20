@@ -1,6 +1,6 @@
 {
-  "fromVersion": "0.5.40",
-  "toVersion": "0.5.43",
+  "fromVersion": "0.5.43",
+  "toVersion": "0.5.44",
   "shellChanged": false,
   "patchUrl": "https://gtake254.github.io/patch.zip",
   "patchUrls": [
@@ -9,93 +9,53 @@
     "https://raw.githubusercontent.com/gtake254/gtake254.github.io/main/patch.zip",
     "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main"
   ],
-  "patchSha256": "f9ef63b5abdd7ab222b0a37f8f6f8eb8156ff376c7178974559e6403131cd2ed",
-  "patchSize": 434113,
+  "patchSha256": "9636f1f729240f9d54df3cfacb4fb8688aa75ffa6f4f4c8eaf6102a6e65b9167",
+  "patchSize": 376796,
   "files": [
     {
-      "path": "data/nairobi_cbd_landmarks.json",
-      "sha256": "fe1f42d0fdc9392f58e737d5e4cacb04533fcbc23a07afac3d71ba6f23e5ecc2",
-      "size": 46990
-    },
-    {
       "path": "preview/index.html",
-      "sha256": "d26d3fbbb5c91927e899bae015dc177e94a053e7ce7ed188e45fbcd3559e6b2e",
-      "size": 820708
-    },
-    {
-      "path": "preview/patch-updater.js",
-      "sha256": "8ae9acadfcb2832b5ec9093293ecd3bb00dc02afcfe3d26fe17b63eda3deb021",
-      "size": 20113
+      "sha256": "d2bca5e712061b2bc9930eaa3871c137591df5c6778be01c696645bd314811f2",
+      "size": 822112
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "eece334f462b551a7bf2c25bc2426f82072ad7d2866a76d5538a18f6d78d8211",
+      "sha256": "78ee526b65105f64dbfb389a5fcc902787ec2e66005a29a6bb406fc7cc5df9fd",
       "size": 14204
     },
     {
       "path": "preview/v22_perf.js",
-      "sha256": "08585da9751e4ca2f3a16c9c3435e60ecc8691dd393c4aae6a407a771980d3e4",
+      "sha256": "caedeacf41fb846d5e9ae850df33fbc877a66f526e44c1990074811aae3a8cb0",
       "size": 8418
     },
     {
-      "path": "preview/v23_roadmap.js",
-      "sha256": "e0be54edfd99494f11730f90fc8f6e574756de58cfc8613e742fb61b6f286439",
-      "size": 25936
-    },
-    {
-      "path": "preview/v27_upgrades.js",
-      "sha256": "c2c5cddaf47149eb16a5224943e3ca37cec65da18057c59ac10a1d572e1a6058",
-      "size": 19377
-    },
-    {
-      "path": "preview/v54_alignment.js",
-      "sha256": "1aefab895b12a6a50c01a394fba642cdfd3d64f054d3f8d467fd15c23d9a964c",
-      "size": 14705
-    },
-    {
       "path": "preview/v67_fps.js",
-      "sha256": "78774a232893aea006ff505c59a090cf394e3856b97a2bba8e7c9bdf5f55b2ec",
+      "sha256": "400770d7a1120dbfde228d42b7f78b1366726bd255f46aad9c3a9b16e5a5b2a2",
       "size": 10118
     },
     {
       "path": "preview/v68_loading.js",
-      "sha256": "13c26c4074aa26469203e6c6f4ca532a61b3529e92f172da999608df35233c2a",
+      "sha256": "9c0d0f3e342ff145110ab942247576438668cbc32dc2fb18881c6faf765f9e92",
       "size": 8357
     },
     {
       "path": "preview/v71_features.js",
-      "sha256": "ce7a7ff70d23c052870c85c1e9299802deb3f3f0840feb23c5ab1551cb3b5e0a",
+      "sha256": "203b265039b96618666a37173238c6a5c0ef559e6c9500731eb1826fa61ed42f",
       "size": 22625
     },
     {
       "path": "preview/v72_graphics.js",
-      "sha256": "2bd09d6e0ee3c58f1fad312b53334366ad9b95a0c0bc2a769aa20583cac25885",
+      "sha256": "07f41350b6d0fdc47a76a590f0ccb73fa54957da9196ef6280a46b2fa4e42bf1",
       "size": 10987
     },
     {
       "path": "preview/v73_living.js",
-      "sha256": "e1a7d0cbe73afb84fe24a1c6583f77c2a6188fe7ef99ea77f1dd5e43b1a160d0",
+      "sha256": "d073ff2af85115bcbc4813997115652660a46bdca9503c4cc982458e8b15ed68",
       "size": 9001
     },
     {
       "path": "preview/v74_water.js",
-      "sha256": "547e722cb25a3cfb96127f14edcc6956500cf534644f5d3a6cdfe50822cb5dd7",
+      "sha256": "c0ebb39e13009a6d6b8bfb9fda2c20fa083ea861ac3a0fc317dfa461714a2809",
       "size": 7676
-    },
-    {
-      "path": "preview/v77_lod.js",
-      "sha256": "b394f3c0a80dd765e55e13255e86937fa34a2bbb0f80caeea729f5403a462714",
-      "size": 3897
-    },
-    {
-      "path": "preview/v81_signage.js",
-      "sha256": "b3be17afd5a93d5f77654db529d42eddb9dcd139c4cee1795c928ba6449e79a0",
-      "size": 26770
-    },
-    {
-      "path": "preview/v82_audio.js",
-      "sha256": "9ca4aeabd1908d4a9bc987434fd86687b09dc4039984be5f163b89de6a480ac0",
-      "size": 35457
     }
   ]
 }
