@@ -1,20 +1,15 @@
 {
-  "fromVersion": "0.5.34",
+  "fromVersion": "0.5.35",
   "toVersion": "0.5.36",
   "shellChanged": false,
   "patchUrl": "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main",
-  "patchSha256": "000409a19345d4408535b9c8ba33405dd3206a8658dccf75afde291ee966c8d9",
-  "patchSize": 345843,
+  "patchSha256": "1f3440d122cf78e293f02696c3ac8c6589bd639a7f76178d3f0662d0c9beb201",
+  "patchSize": 340457,
   "files": [
     {
       "path": "preview/index.html",
       "sha256": "dff298e831440bf33f885d6e18b970ba6c9689ed39b15d78f8d65396f466e6d4",
       "size": 759983
-    },
-    {
-      "path": "preview/patch-updater.js",
-      "sha256": "b80401c2a68041a44898ba46ab4b9e39df175f889044c61557dddd8104360110",
-      "size": 15272
     },
     {
       "path": "preview/update-check.js",
