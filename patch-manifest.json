@@ -1,6 +1,6 @@
 {
   "fromVersion": "0.5.40",
-  "toVersion": "0.5.42",
+  "toVersion": "0.5.43",
   "shellChanged": false,
   "patchUrl": "https://gtake254.github.io/patch.zip",
   "patchUrls": [
@@ -9,8 +9,8 @@
     "https://raw.githubusercontent.com/gtake254/gtake254.github.io/main/patch.zip",
     "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main"
   ],
-  "patchSha256": "fd23d6cbc13faf10ea4b01c4005323d92d474bee1213ac6d726ff0dce829dc6b",
-  "patchSize": 434111,
+  "patchSha256": "f9ef63b5abdd7ab222b0a37f8f6f8eb8156ff376c7178974559e6403131cd2ed",
+  "patchSize": 434113,
   "files": [
     {
       "path": "data/nairobi_cbd_landmarks.json",
@@ -19,7 +19,7 @@
     },
     {
       "path": "preview/index.html",
-      "sha256": "0e8c779c47cd41aadc19a3abb467625e5d93dadbe7827703588918ac254e3095",
+      "sha256": "d26d3fbbb5c91927e899bae015dc177e94a053e7ce7ed188e45fbcd3559e6b2e",
       "size": 820708
     },
     {
@@ -29,12 +29,12 @@
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "c1299b8ed423e051072598bcc4fcc559569c207250348736dcefc7cb6484c6eb",
+      "sha256": "eece334f462b551a7bf2c25bc2426f82072ad7d2866a76d5538a18f6d78d8211",
       "size": 14204
     },
     {
       "path": "preview/v22_perf.js",
-      "sha256": "6dd824fbcd3cc7aab2da397b44e12517e3726a3f9ec75d0de16f80e7a75bb2e8",
+      "sha256": "08585da9751e4ca2f3a16c9c3435e60ecc8691dd393c4aae6a407a771980d3e4",
       "size": 8418
     },
     {
@@ -54,32 +54,32 @@
     },
     {
       "path": "preview/v67_fps.js",
-      "sha256": "0e042364b4b2e95b4f25762a2a05ad3019f0f65ee74e422be8a065cc37409620",
+      "sha256": "78774a232893aea006ff505c59a090cf394e3856b97a2bba8e7c9bdf5f55b2ec",
       "size": 10118
     },
     {
       "path": "preview/v68_loading.js",
-      "sha256": "7ff6a9ea78a9eb5e74d9538ca34f860a220a3a62e8efaca38616bbdd62057f35",
+      "sha256": "13c26c4074aa26469203e6c6f4ca532a61b3529e92f172da999608df35233c2a",
       "size": 8357
     },
     {
       "path": "preview/v71_features.js",
-      "sha256": "28e722215c9d4ddec4192fdfaa3d0aca5f82cb12bcf8d65e2f06d11db48bf506",
+      "sha256": "ce7a7ff70d23c052870c85c1e9299802deb3f3f0840feb23c5ab1551cb3b5e0a",
       "size": 22625
     },
     {
       "path": "preview/v72_graphics.js",
-      "sha256": "39d7e2cb44eb99be378fb033e4939271cce0232eb0f6a3e3863a25b6624a403c",
+      "sha256": "2bd09d6e0ee3c58f1fad312b53334366ad9b95a0c0bc2a769aa20583cac25885",
       "size": 10987
     },
     {
       "path": "preview/v73_living.js",
-      "sha256": "c18c0e7f93514954e738c343306245863b4dc09f897d7241c54e7f6bef473684",
+      "sha256": "e1a7d0cbe73afb84fe24a1c6583f77c2a6188fe7ef99ea77f1dd5e43b1a160d0",
       "size": 9001
     },
     {
       "path": "preview/v74_water.js",
-      "sha256": "dbf9f62190f89d6eb7f00b8b532069870596015e1861deba8f4ef945850f9068",
+      "sha256": "547e722cb25a3cfb96127f14edcc6956500cf534644f5d3a6cdfe50822cb5dd7",
       "size": 7676
     },
     {
