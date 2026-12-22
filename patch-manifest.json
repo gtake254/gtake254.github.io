@@ -1,6 +1,6 @@
 {
-  "fromVersion": "0.5.48",
-  "toVersion": "0.5.49",
+  "fromVersion": "0.5.49",
+  "toVersion": "0.5.50",
   "shellChanged": false,
   "patchUrl": "https://gtake254.github.io/patch.zip",
   "patchUrls": [
@@ -9,138 +9,138 @@
     "https://raw.githubusercontent.com/gtake254/gtake254.github.io/main/patch.zip",
     "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main"
   ],
-  "patchSha256": "7aeb54d1af7f83924e816cf8862ec6e43a04b2fd11e2375c27e19e8a324567d7",
-  "patchSize": 507417,
+  "patchSha256": "229f9ff2550715cbd9f463a6d24c5b6a7a3f1dd2537fc9e8a9a0320122df0bf7",
+  "patchSize": 514426,
   "files": [
     {
-      "path": "preview/building_textures.js",
-      "sha256": "e04ed4f9235adee8293a842db49c413ea4a0c2d5d9e26bbd2f42bec4e1d75736",
-      "size": 14895
+      "path": "preview/human_figure.js",
+      "sha256": "f1d66cb3450fe19dcad176a38e2bd8e5c96799c334564468ad14315356548818",
+      "size": 15822
     },
     {
       "path": "preview/index.html",
-      "sha256": "c19db2508cc694c1e3c3c2931a3fe4aee2c903e0da66ef0f0f7358cc03e731c3",
-      "size": 875521
+      "sha256": "9b89737c7bc2a6e15eb882f296e6517ae2e7a01c639487aefa9cd59d0b31eb38",
+      "size": 884555
     },
     {
       "path": "preview/landmarks_and_sky.js",
-      "sha256": "b9aea7aa2d1bd97f1dea360dc993248549a0c2c68c3d03d8c81a71d873c8c4a7",
-      "size": 47487
+      "sha256": "0e9193e3b95ee2b9a18fb2f2db53431ef33ea4fa8db25ae381ca060de3176226",
+      "size": 50476
+    },
+    {
+      "path": "preview/mixamo_characters.js",
+      "sha256": "b5641dadb8152cfd98bfd5f20eaed1f63f0440949328bfbde77451a4da163f08",
+      "size": 12995
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "60908683b3c257cfb47d58cea09046383c7ab349a42fd9fbdf0a60e43be17410",
+      "sha256": "846e15ce2744b203f7412cc30c09b5ca6940a41fa6af196b562d4c698d5869c3",
       "size": 14462
     },
     {
+      "path": "preview/v02_ads.js",
+      "sha256": "9888e017bfc21882faa9905fa48bec2a96f94b69b47abfe5bdeca358c404f8b4",
+      "size": 20988
+    },
+    {
       "path": "preview/v02_playtest_fixes.js",
-      "sha256": "66f461ee192140d5b2c00b6faaa691802c85d670a1324ab3dd8be5fc99b9d1b2",
-      "size": 33877
+      "sha256": "c1977aac9de9069f2426c691b15adea9ad94d9b2174b9ef7aeb90755ef1e0779",
+      "size": 36942
     },
     {
-      "path": "preview/v02_trains.js",
-      "sha256": "0c1ad3ab7c451e96868d9420add4e06055e0e89efdc0dbd4a3192a625358a7e8",
-      "size": 23615
+      "path": "preview/v08_upgrades.js",
+      "sha256": "4b71dcc9c2960d763de6fe7ddfd9345b639ba844cb5fc425900029d68da79f8c",
+      "size": 19651
     },
     {
-      "path": "preview/v101_perf.js",
-      "sha256": "059ced8a1bacfca8066bd99d88944a3057074e130ee4087b8b77002e159ff9b7",
-      "size": 4078
+      "path": "preview/v103_gfx.js",
+      "sha256": "c15c4eb5d426c85bfcefcc18ffb8e4a925cabb5251f8b3c1bd43f61116865778",
+      "size": 6644
     },
     {
-      "path": "preview/v21_wet.js",
-      "sha256": "9c16b802c21f81473a6f3b69936541a62f6b15258831b41ec0b90ca5b13889fb",
-      "size": 9347
+      "path": "preview/v104_rider_veg.js",
+      "sha256": "ebde1e3cc3ddf414c61d60707b9b40449b70c05d6a5ebf2458a3679cb8d1865a",
+      "size": 8875
+    },
+    {
+      "path": "preview/v106_heli_collision.js",
+      "sha256": "20828ab156858a06d8f0d31bab5689d666789debe1b7e8f3866c58b9cf7bf08f",
+      "size": 4012
+    },
+    {
+      "path": "preview/v108_heli_crash.js",
+      "sha256": "c5ed19ac54cd65c07a8c23d78a3469853e35596dbf79d0ac483cd959d338ac87",
+      "size": 1935
+    },
+    {
+      "path": "preview/v15_life.js",
+      "sha256": "d65d10189a2a76fb9b2f5d0a4a78c2ed3021a14da3fc5a911e6a27efffbf7d39",
+      "size": 5798
     },
     {
       "path": "preview/v22_perf.js",
-      "sha256": "5b3d36db2e1d0ab26c5c02b0abc462b276a7ad02b839298c224d1a2c3de70b83",
+      "sha256": "2597cb37b0e81560678f49d5db98fdf5359bfa74c1ca2cd7618f83e0987b2fb8",
       "size": 8418
     },
     {
       "path": "preview/v35_sunset.js",
-      "sha256": "e93904e72aebb46c34c2d975814216ef85ab886fa739867c2905e4c1633b5329",
-      "size": 9832
+      "sha256": "f4cbffec29cfa330beaf2f36a06e8f45ce0a4142975e29013048c5cb6709b429",
+      "size": 10110
     },
     {
-      "path": "preview/v55_world.js",
-      "sha256": "d674cf197d285c315b5b1669799c007819199d9c71d1dfe00f6f06c6738bf182",
-      "size": 16763
+      "path": "preview/v56_aircraft.js",
+      "sha256": "e09ec13b8f45c8e42d9a02fa0eea3e952e1cfbb3d3e1bcf20cddd47d4650ce40",
+      "size": 11924
     },
     {
       "path": "preview/v60_expressway.js",
-      "sha256": "213c861fe48abc8183aaa198213f462b6c9678f1d750fa3ac75299da12a99542",
-      "size": 34816
-    },
-    {
-      "path": "preview/v60_roads.js",
-      "sha256": "115fc579e70b054d85390ddccc74bb26fac840d2c1345bdbf5ffb0ef5e9af15f",
-      "size": 23515
+      "sha256": "3653b90ba1f051ba9de3f3ba02aa29ec62c3982614772544d9c65c802bc7dce4",
+      "size": 36480
     },
     {
       "path": "preview/v67_fps.js",
-      "sha256": "76198b9388e3d24e51deb15937cbbd6e8c239fd17e0d1974c32436744dbe0b96",
+      "sha256": "16349448030f854c93a14865663423dedf1a2d1dd11fc6504201321d4e7fa9e5",
       "size": 10118
     },
     {
       "path": "preview/v68_loading.js",
-      "sha256": "b52815c0fdf8b63d80845d1d3742ad102858fe8d3003a048871a76cc7e8e14c3",
+      "sha256": "d3f198c84810fa6496277c9b3831ee9458abfcedc28aab012a07f8303e063b10",
       "size": 8357
     },
     {
       "path": "preview/v71_features.js",
-      "sha256": "d0953ec091c97d288a4bf73807d385e3540723645678aed995945f25630cd571",
+      "sha256": "7a3d10b1537a305144469ba7de27b15c0be0fd270adb3df1720b7ac837c33420",
       "size": 22910
     },
     {
       "path": "preview/v72_graphics.js",
-      "sha256": "87ee6c6d3ce7d0ed378c805804ef8d46ac879e2ddf57bc96b434ce859174b11b",
+      "sha256": "c3b05dbe14f22764c6a8668065e81a1f2ccf7cf5532d8333e8c7e7ba264a5edc",
       "size": 10987
     },
     {
       "path": "preview/v73_living.js",
-      "sha256": "3a98ee050cf7cd729da5940acfbf5a3869e11f337a7dca9bc83f124be1292b9a",
+      "sha256": "e0d8f88bec61960e41ffeaa8dd0b3703bd901ad3f9abaefff36c607c4df799f5",
       "size": 9204
     },
     {
       "path": "preview/v74_water.js",
-      "sha256": "e555527ae76f53882d07d4f2ab2650ed119d269415c3c50d355d527c5bb4a923",
+      "sha256": "07e65547bf051e56e333a33cf22c5f9f4b45e26c300fc94546cfc9a58a8a3e4e",
       "size": 7810
     },
     {
-      "path": "preview/v75_guns_heli.js",
-      "sha256": "e9d259251752ffae7cd7588eb41e02b8a35da7d1102d8bc7a4b5440040a6fcbe",
-      "size": 19923
-    },
-    {
       "path": "preview/v90_fixes.js",
-      "sha256": "c622f09b5e710540f1d62db556fb16625b1bfe14f4afe331b68d17072a60362c",
+      "sha256": "36879c52ed9b53853f22f43818bccda63c56b8422756e85a304b0c5218235729",
       "size": 4326
     },
     {
-      "path": "preview/v91_systems.js",
-      "sha256": "e3cd1785b801df441c6e73afef326a143bfa7133a44e0e652caa7709f0dd0cb8",
-      "size": 14660
+      "path": "preview/v92_npc.js",
+      "sha256": "3011f35748d07bd1b8b5f75c6b56a82f8058ec5bbcd5e801c2c441c5395704b1",
+      "size": 68346
     },
     {
       "path": "preview/v92_traffic.js",
-      "sha256": "3b3a55735970a1fe58c81f6624c3d7e4d4eb23d024ec65515968079ab6a712d9",
+      "sha256": "cc7b2dffa1eff9162dd1d5fc255f1c63b9ec651c3c63928883a50c4a486184f3",
       "size": 41229
-    },
-    {
-      "path": "preview/v94_particles.js",
-      "sha256": "4d58ec2b56293a78d1b9bda5d29b1e2ace892e5e0a5358a258748198a990040a",
-      "size": 7264
-    },
-    {
-      "path": "preview/v98_damage.js",
-      "sha256": "06720cee3b94fbee67d92098d7d4ae5e2a69ebd9ac7ea4d298107092a7d8e3c0",
-      "size": 1158
-    },
-    {
-      "path": "preview/world_props.js",
-      "sha256": "5c139d1145153ea2994d79f288298cc5986f2e3aea72a58f6fa9f1453edaeb1c",
-      "size": 39724
     }
   ]
 }
