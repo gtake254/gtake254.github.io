@@ -1,6 +1,6 @@
 {
-  "fromVersion": "0.5.49",
-  "toVersion": "0.5.50",
+  "fromVersion": "0.5.50",
+  "toVersion": "0.5.51",
   "shellChanged": false,
   "patchUrl": "https://gtake254.github.io/patch.zip",
   "patchUrls": [
@@ -9,137 +9,72 @@
     "https://raw.githubusercontent.com/gtake254/gtake254.github.io/main/patch.zip",
     "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main"
   ],
-  "patchSha256": "229f9ff2550715cbd9f463a6d24c5b6a7a3f1dd2537fc9e8a9a0320122df0bf7",
-  "patchSize": 514426,
+  "patchSha256": "1a828100414c1692a6f3241dd26b3ac10965bd5254fece944b37de135f800eed",
+  "patchSize": 436178,
   "files": [
     {
-      "path": "preview/human_figure.js",
-      "sha256": "f1d66cb3450fe19dcad176a38e2bd8e5c96799c334564468ad14315356548818",
-      "size": 15822
-    },
-    {
       "path": "preview/index.html",
-      "sha256": "9b89737c7bc2a6e15eb882f296e6517ae2e7a01c639487aefa9cd59d0b31eb38",
-      "size": 884555
-    },
-    {
-      "path": "preview/landmarks_and_sky.js",
-      "sha256": "0e9193e3b95ee2b9a18fb2f2db53431ef33ea4fa8db25ae381ca060de3176226",
-      "size": 50476
-    },
-    {
-      "path": "preview/mixamo_characters.js",
-      "sha256": "b5641dadb8152cfd98bfd5f20eaed1f63f0440949328bfbde77451a4da163f08",
-      "size": 12995
+      "sha256": "fd54b62595838040b32f7f96272b6649206df312d182bb1387e67ea681d18101",
+      "size": 885838
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "846e15ce2744b203f7412cc30c09b5ca6940a41fa6af196b562d4c698d5869c3",
+      "sha256": "6158694e856c9737de42a3d6f490f8a3be82057fca6d2d5932d4a4926e9135a7",
       "size": 14462
     },
     {
-      "path": "preview/v02_ads.js",
-      "sha256": "9888e017bfc21882faa9905fa48bec2a96f94b69b47abfe5bdeca358c404f8b4",
-      "size": 20988
-    },
-    {
-      "path": "preview/v02_playtest_fixes.js",
-      "sha256": "c1977aac9de9069f2426c691b15adea9ad94d9b2174b9ef7aeb90755ef1e0779",
-      "size": 36942
-    },
-    {
-      "path": "preview/v08_upgrades.js",
-      "sha256": "4b71dcc9c2960d763de6fe7ddfd9345b639ba844cb5fc425900029d68da79f8c",
-      "size": 19651
-    },
-    {
-      "path": "preview/v103_gfx.js",
-      "sha256": "c15c4eb5d426c85bfcefcc18ffb8e4a925cabb5251f8b3c1bd43f61116865778",
-      "size": 6644
-    },
-    {
-      "path": "preview/v104_rider_veg.js",
-      "sha256": "ebde1e3cc3ddf414c61d60707b9b40449b70c05d6a5ebf2458a3679cb8d1865a",
-      "size": 8875
-    },
-    {
-      "path": "preview/v106_heli_collision.js",
-      "sha256": "20828ab156858a06d8f0d31bab5689d666789debe1b7e8f3866c58b9cf7bf08f",
-      "size": 4012
-    },
-    {
-      "path": "preview/v108_heli_crash.js",
-      "sha256": "c5ed19ac54cd65c07a8c23d78a3469853e35596dbf79d0ac483cd959d338ac87",
-      "size": 1935
-    },
-    {
-      "path": "preview/v15_life.js",
-      "sha256": "d65d10189a2a76fb9b2f5d0a4a78c2ed3021a14da3fc5a911e6a27efffbf7d39",
-      "size": 5798
+      "path": "preview/v111_city_tile.js",
+      "sha256": "b10827fc74dc40272839a7089984e62fae82a8f00044d23028559dd2f01bc97d",
+      "size": 13512
     },
     {
       "path": "preview/v22_perf.js",
-      "sha256": "2597cb37b0e81560678f49d5db98fdf5359bfa74c1ca2cd7618f83e0987b2fb8",
+      "sha256": "adb16001e47d519b3007c256909395cf2c3c13875e827425877fea129e4ad3be",
       "size": 8418
     },
     {
-      "path": "preview/v35_sunset.js",
-      "sha256": "f4cbffec29cfa330beaf2f36a06e8f45ce0a4142975e29013048c5cb6709b429",
-      "size": 10110
-    },
-    {
-      "path": "preview/v56_aircraft.js",
-      "sha256": "e09ec13b8f45c8e42d9a02fa0eea3e952e1cfbb3d3e1bcf20cddd47d4650ce40",
-      "size": 11924
-    },
-    {
-      "path": "preview/v60_expressway.js",
-      "sha256": "3653b90ba1f051ba9de3f3ba02aa29ec62c3982614772544d9c65c802bc7dce4",
-      "size": 36480
-    },
-    {
       "path": "preview/v67_fps.js",
-      "sha256": "16349448030f854c93a14865663423dedf1a2d1dd11fc6504201321d4e7fa9e5",
+      "sha256": "10e8da540d88c73655aaf1853c3946e25059b0c2ddc0f49bec303c53801ad073",
       "size": 10118
     },
     {
       "path": "preview/v68_loading.js",
-      "sha256": "d3f198c84810fa6496277c9b3831ee9458abfcedc28aab012a07f8303e063b10",
+      "sha256": "de3bcdb5e8b80e0f3071d924ee1c54b1f05d451a262f2c723e6314323e2f01ec",
       "size": 8357
     },
     {
       "path": "preview/v71_features.js",
-      "sha256": "7a3d10b1537a305144469ba7de27b15c0be0fd270adb3df1720b7ac837c33420",
+      "sha256": "e5990fd225287b72300957e6aad0c65b1fd2bad491030fa3368ebb3fb979bd53",
       "size": 22910
     },
     {
       "path": "preview/v72_graphics.js",
-      "sha256": "c3b05dbe14f22764c6a8668065e81a1f2ccf7cf5532d8333e8c7e7ba264a5edc",
+      "sha256": "f64f24a5968c7114daa3f4b16b902364ba6e768d7bf0d5c2f7260638a97f7c84",
       "size": 10987
     },
     {
       "path": "preview/v73_living.js",
-      "sha256": "e0d8f88bec61960e41ffeaa8dd0b3703bd901ad3f9abaefff36c607c4df799f5",
+      "sha256": "9daa65cde5c92d44783ed99dab0dba914fe6c47d939ac4a45e0fd907992769b2",
       "size": 9204
     },
     {
       "path": "preview/v74_water.js",
-      "sha256": "07e65547bf051e56e333a33cf22c5f9f4b45e26c300fc94546cfc9a58a8a3e4e",
+      "sha256": "3eeb0c1b3662679e49b176dfde17f757724da22cd74e79f804a32faffc4f311c",
       "size": 7810
     },
     {
       "path": "preview/v90_fixes.js",
-      "sha256": "36879c52ed9b53853f22f43818bccda63c56b8422756e85a304b0c5218235729",
+      "sha256": "d8a5fa2492387be3a339f8cbae457239ef4fa462065c2b7b99de95b5750b9ab2",
       "size": 4326
     },
     {
       "path": "preview/v92_npc.js",
-      "sha256": "3011f35748d07bd1b8b5f75c6b56a82f8058ec5bbcd5e801c2c441c5395704b1",
+      "sha256": "fedb2b051eb86e0d6b7c2253fe9ae4508de04dc671cade158d08c276da1e5d94",
       "size": 68346
     },
     {
       "path": "preview/v92_traffic.js",
-      "sha256": "cc7b2dffa1eff9162dd1d5fc255f1c63b9ec651c3c63928883a50c4a486184f3",
+      "sha256": "65dae482d73de73f2e98162ccc22ef27466241ac31f964233b95852d64478617",
       "size": 41229
     }
   ]
