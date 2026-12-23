@@ -121,7 +121,7 @@ footer{border-top:1px solid var(--border);padding:56px 0 28px}.footgrid{display:
 </svg></div></div>
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>TWENDE</span><span class="star">*</span><span>TWENDE</span><span class="star">*</span><span>TWENDE</span><span class="star">*</span><span>TWENDE</span><span class="star">*</span><span>TWENDE</span><span class="star">*</span><span>TWENDE</span><span class="star">*</span></div></div>
 <section aria-label="Game stats"><div class="container"><ul class="stats stagger">
-<li><strong data-count="9">0</strong><span>Ad spaces</span></li><li><strong data-count="49">0</strong><span>Animations</span></li><li><strong data-count="1">0</strong><span>Continuous city</span></li><li><strong>KB</strong><span>Patch updates</span></li><li aria-label="Installer downloads across all GTAKe releases"><strong id="downloadsCount" data-count="100" title="Installer downloads across all GTAKe releases">100</strong><span>Downloads</span><small id="installsCount">Installs -</small></li></ul></div></section>
+<li><strong data-count="9">0</strong><span>Ad spaces</span></li><li><strong data-count="49">0</strong><span>Animations</span></li><li><strong data-count="1">0</strong><span>Continuous city</span></li><li><strong>KB</strong><span>Patch updates</span></li><li aria-label="GTAKe v0.5.52 installer downloads"><strong id="downloadsCount" data-count="1" title="GTAKe v0.5.52 installer downloads">1</strong><span>Downloads</span><small id="installsCount">Installs -</small></li></ul></div></section>
 <section id="features"><div class="container"><div class="head reveal"><p class="kicker">Features</p><h2>Everything<br>that matters.</h2><p>Real systems in the current build. No invented expansion, no fake version, no filler.</p></div>
 <div class="features">
 <div class="tiltwrap reveal"><article class="feature tilt"><span class="num">01</span><h3>Real Nairobi CBD</h3><p>KICC, Kencom, Archives, Uhuru Park, stages, signs, traffic and street life in one continuous city.</p></article></div>
@@ -175,11 +175,9 @@ function count(el){var target=+el.dataset.count||0,start=performance.now();el.da
 var counters=document.querySelectorAll('[data-count]');
 if('IntersectionObserver' in window){var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);cio.unobserve(e.target);}});},{threshold:.4});counters.forEach(function(el){cio.observe(el);});}else counters.forEach(count);
 var downloadsEl=document.getElementById('downloadsCount');
-function setDownloads(total){if(!downloadsEl||!isFinite(total)||total<=0)return;downloadsEl.dataset.count=String(Math.round(total));if(!downloadsEl.dataset.counting)downloadsEl.textContent=formatCount(total);}
-try{var cachedDownloads=JSON.parse(localStorage.getItem('gtakeDownloadsTotal')||'null');if(cachedDownloads&&cachedDownloads.total>0)setDownloads(cachedDownloads.total);}catch(e){}
+function setDownloads(total){if(!downloadsEl||!isFinite(total)||total<0)return;downloadsEl.dataset.count=String(Math.round(total));if(!downloadsEl.dataset.counting)downloadsEl.textContent=formatCount(total);}
+try{var cachedDownloads=JSON.parse(localStorage.getItem('gtakeDownloadsV052')||'null');if(cachedDownloads&&cachedDownloads.total>=0)setDownloads(cachedDownloads.total);}catch(e){}
 (function loadDownloads(){
- var cacheAge=Infinity;
- try{var c=JSON.parse(localStorage.getItem('gtakeDownloadsTotal')||'null');if(c&&c.at)cacheAge=Date.now()-c.at;}catch(e){}
  var githubInstalls=null,abacusInstalls=null,installsDone=false;
  function showInstalls(){
   var el=document.getElementById('installsCount');if(!el)return;
@@ -194,33 +192,16 @@ try{var cachedDownloads=JSON.parse(localStorage.getItem('gtakeDownloadsTotal')||
   if(!res.ok)throw new Error('Abacus '+res.status);
   return res.json();
  }).then(function(data){abacusInstalls=Number(data&&data.value)||0;showInstalls();}).catch(function(){abacusInstalls=null;showInstalls();});
- if(cacheAge<3600000){
-  fetch('https://api.github.com/repos/algorethmpwd/GTAKe-releases/releases/tags/v0.5.52',{headers:{'Accept':'application/vnd.github+json'}}).then(function(res){if(!res.ok)throw new Error('GitHub '+res.status);return res.json();}).then(function(release){githubInstalls=0;(release.assets||[]).forEach(function(asset){if(asset.name==='gtake-manifest.json')githubInstalls=Number(asset.download_count)||0;});showInstalls();}).catch(function(){githubInstalls=null;showInstalls();});
-  return;
- }
- var total=0,page=1;
- function nextPage(){
-  if(page>10){finish();return;}
-  fetch('https://api.github.com/repos/algorethmpwd/GTAKe-releases/releases?per_page=100&page='+page,{headers:{'Accept':'application/vnd.github+json'}}).then(function(res){
-   if(!res.ok)throw new Error('GitHub '+res.status);
-   return res.json();
-  }).then(function(releases){
-   if(!Array.isArray(releases))throw new Error('Bad releases response');
-   releases.forEach(function(release){
-    (release.assets||[]).forEach(function(asset){
-     if(/setup\.exe$/i.test(asset.name||''))total+=Number(asset.download_count)||0;
-     if(release.tag_name==='v0.5.52'&&asset.name==='gtake-manifest.json')githubInstalls=Number(asset.download_count)||0;
-    });
-   });
-   if(releases.length===100){page++;nextPage();}else finish();
-  }).catch(function(){githubInstalls=null;showInstalls();/* Keep the last known 100 fallback. */});
- }
- function finish(){
-  if(total>0){setDownloads(total);try{localStorage.setItem('gtakeDownloadsTotal',JSON.stringify({total:total,at:Date.now()}));}catch(e){}}
-  if(githubInstalls===null)githubInstalls=0;
+ fetch('https://api.github.com/repos/algorethmpwd/GTAKe-releases/releases/tags/v0.5.52',{headers:{'Accept':'application/vnd.github+json'}}).then(function(res){if(!res.ok)throw new Error('GitHub '+res.status);return res.json();}).then(function(release){
+  var total=0;githubInstalls=0;
+  (release.assets||[]).forEach(function(asset){
+   if(asset.name==='GTAKe_0.5.52_x64-setup.exe')total+=Number(asset.download_count)||0;
+   if(asset.name==='gtake-manifest.json')githubInstalls=Number(asset.download_count)||0;
+  });
+  setDownloads(total);
+  try{localStorage.setItem('gtakeDownloadsV052',JSON.stringify({total:total,at:Date.now()}));}catch(e){}
   showInstalls();
- }
- nextPage();
+ }).catch(function(){githubInstalls=null;showInstalls();/* Keep the last known v0.5.52 fallback. */});
 })();
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.tilt').forEach(function(card){card.addEventListener('mousemove',function(e){var r=card.getBoundingClientRect();card.style.setProperty('--rx',(((e.clientY-r.top)/r.height-.5)*-9)+'deg');card.style.setProperty('--ry',(((e.clientX-r.left)/r.width-.5)*9)+'deg');});card.addEventListener('mouseleave',function(){card.style.setProperty('--rx','0deg');card.style.setProperty('--ry','0deg');});});
 document.addEventListener('click',function(e){var btn=e.target.closest('[data-copy]');if(!btn)return;var label=btn.querySelector('.copy-label'),old=label.textContent;
