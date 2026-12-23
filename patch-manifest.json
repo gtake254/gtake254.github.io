@@ -1,6 +1,6 @@
 {
-  "fromVersion": "0.5.50",
-  "toVersion": "0.5.51",
+  "fromVersion": "0.5.51",
+  "toVersion": "0.5.52",
   "shellChanged": false,
   "patchUrl": "https://gtake254.github.io/patch.zip",
   "patchUrls": [
@@ -9,72 +9,92 @@
     "https://raw.githubusercontent.com/gtake254/gtake254.github.io/main/patch.zip",
     "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main"
   ],
-  "patchSha256": "1a828100414c1692a6f3241dd26b3ac10965bd5254fece944b37de135f800eed",
-  "patchSize": 436178,
+  "patchSha256": "4837a988cd4659c3cafa95ab0b39d1942a16fdd985921e7e8d4efe0d1bb1084b",
+  "patchSize": 469841,
   "files": [
     {
+      "path": "preview/building_textures.js",
+      "sha256": "79c0c63b9995ad62eaeb5683a2ed84bffeb313554dc7ed8be30795a3a53376c0",
+      "size": 16347
+    },
+    {
       "path": "preview/index.html",
-      "sha256": "fd54b62595838040b32f7f96272b6649206df312d182bb1387e67ea681d18101",
-      "size": 885838
+      "sha256": "0ea5a5410330b60f66f2bf69b2b32492539ff13b0cd83604ee1d0b26c4f545f6",
+      "size": 896285
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "6158694e856c9737de42a3d6f490f8a3be82057fca6d2d5932d4a4926e9135a7",
+      "sha256": "3a0652b319d484a50b26d33afaca2d3c43d3d664d3f209432a1b8ebb1fcf41d4",
       "size": 14462
     },
     {
-      "path": "preview/v111_city_tile.js",
-      "sha256": "b10827fc74dc40272839a7089984e62fae82a8f00044d23028559dd2f01bc97d",
-      "size": 13512
+      "path": "preview/v112_install_counter.js",
+      "sha256": "8d5d951aadd07bc254ff7a9576ce827a831db40276cc8ee287fc67543019da4f",
+      "size": 10327
+    },
+    {
+      "path": "preview/v112_night.js",
+      "sha256": "a466d5c39c6f35a995f333d214e38f24e8b4b14a79f1803e2f80a6c9f84e5f28",
+      "size": 50017
     },
     {
       "path": "preview/v22_perf.js",
-      "sha256": "adb16001e47d519b3007c256909395cf2c3c13875e827425877fea129e4ad3be",
+      "sha256": "56a3cd3f023317c0c36d2c3e0a2e1a7da6d5d9cadd918440731c70e7f0d224e4",
       "size": 8418
     },
     {
+      "path": "preview/v54_alignment.js",
+      "sha256": "9dc0a96c1502ba7fce1c639a64748155e49a93aeb34065b30e507d7724280ba8",
+      "size": 15323
+    },
+    {
       "path": "preview/v67_fps.js",
-      "sha256": "10e8da540d88c73655aaf1853c3946e25059b0c2ddc0f49bec303c53801ad073",
+      "sha256": "eb698f108c18935a3cc48dfa123251b9c7a37b02cb7acdf5e1d580938062c036",
       "size": 10118
     },
     {
       "path": "preview/v68_loading.js",
-      "sha256": "de3bcdb5e8b80e0f3071d924ee1c54b1f05d451a262f2c723e6314323e2f01ec",
+      "sha256": "189e28f57e20cf2511ce51001d80148a359ad2a811d8b90bd39fa310caa9b0e1",
       "size": 8357
     },
     {
       "path": "preview/v71_features.js",
-      "sha256": "e5990fd225287b72300957e6aad0c65b1fd2bad491030fa3368ebb3fb979bd53",
+      "sha256": "6a0fc5fef69f72f116f5108fb863010e097fec36d7b4dce9e22e9bc34566f23c",
       "size": 22910
     },
     {
       "path": "preview/v72_graphics.js",
-      "sha256": "f64f24a5968c7114daa3f4b16b902364ba6e768d7bf0d5c2f7260638a97f7c84",
+      "sha256": "e584c122bbb27c069392f35e05956253e8a967a3f66cc269c3df3682541125ad",
       "size": 10987
     },
     {
       "path": "preview/v73_living.js",
-      "sha256": "9daa65cde5c92d44783ed99dab0dba914fe6c47d939ac4a45e0fd907992769b2",
+      "sha256": "80b2f399b025820a009c734666047956f20dc8316d7150a02422bafb2c214754",
       "size": 9204
     },
     {
       "path": "preview/v74_water.js",
-      "sha256": "3eeb0c1b3662679e49b176dfde17f757724da22cd74e79f804a32faffc4f311c",
+      "sha256": "050cf7085fc177deb721d9b51a820985cdde1ba3ec39ddc57044f4b3b1462f58",
       "size": 7810
     },
     {
       "path": "preview/v90_fixes.js",
-      "sha256": "d8a5fa2492387be3a339f8cbae457239ef4fa462065c2b7b99de95b5750b9ab2",
+      "sha256": "d06a5eff0781cb4cffb14c3270f87ee6f0c91c8121d218a382e74ff9ef22e528",
       "size": 4326
     },
     {
+      "path": "preview/v91_systems.js",
+      "sha256": "01f9ab848fffe1f6285f09417fbe689eeb0b72d056b5c84dc3b351d59d9a08cc",
+      "size": 14665
+    },
+    {
       "path": "preview/v92_npc.js",
-      "sha256": "fedb2b051eb86e0d6b7c2253fe9ae4508de04dc671cade158d08c276da1e5d94",
+      "sha256": "02debdec6cb2b379e24b7122d5df5be6f67bc3e8e05ae60a1536fd13605c1827",
       "size": 68346
     },
     {
       "path": "preview/v92_traffic.js",
-      "sha256": "65dae482d73de73f2e98162ccc22ef27466241ac31f964233b95852d64478617",
+      "sha256": "35357e4df60d13e92655069d45f46fd6f044024901aa9fcf74d9cb31cf953126",
       "size": 41229
     }
   ]
