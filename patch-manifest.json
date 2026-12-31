@@ -1,20 +1,40 @@
 {
-  "fromVersion": "0.5.68",
-  "toVersion": "0.5.69",
+  "fromVersion": "0.5.69",
+  "toVersion": "0.5.70",
   "shellChanged": false,
   "patchUrl": "https://gtake254.github.io/patch.zip",
-  "patchSha256": "2eda752dfc0cb055c8bda2543730eccd39b35ab038317185c499bdee4bc6eaa1",
-  "patchSize": 432264,
+  "patchSha256": "ac53fd75b1c6c06b5e5de6097c3fbdeee1bb25817397bfc33562e40e1d2d1801",
+  "patchSize": 473942,
   "files": [
     {
       "path": "preview/index.html",
-      "sha256": "bba5fbe65e1622a6ea8cba6c3b381de57ef41306b5cf4d5cd6c5b8fe25f844b4",
-      "size": 1101772
+      "size": 1104105,
+      "sha256": "4a4b53372de0f406bea9557ece6214ea378a9c04c4c23c1094b5306b4d3ad08e"
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "6cd7fa2d5c265fb7251f62df86aa0049c1dfb397519431c837fbeae8e2560274",
-      "size": 14545
+      "size": 14545,
+      "sha256": "efa89e3881f234b2a7a07ea6faf2076bf28de671722258d7b1b6553a99db49d1"
+    },
+    {
+      "path": "preview/v189_gait.js",
+      "size": 29497,
+      "sha256": "a2791f88295647fc0490dc7fc0caf0112a3215f88155f462f9a6f8b6e5c955c9"
+    },
+    {
+      "path": "preview/v190_visualfix.js",
+      "size": 22507,
+      "sha256": "dbf9f6c310013557744e8be43d98064cde709e727c754072203d39e2c78038ca"
+    },
+    {
+      "path": "preview/v191_worldfix.js",
+      "size": 25727,
+      "sha256": "043fd87a0c6edbe4b0fc604b2596831470668c3d90c11a096b5a04307536bb69"
+    },
+    {
+      "path": "preview/v192_visualqa.js",
+      "size": 40819,
+      "sha256": "3e46f056ca087fd6043aecde63fbfbfbad14b55c545d5d67f7599db5483f25d9"
     }
   ]
 }
