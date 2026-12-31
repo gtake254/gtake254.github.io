@@ -1,29 +1,24 @@
 {
-  "fromVersion": "0.5.70",
-  "toVersion": "0.5.71",
+  "fromVersion": "0.5.71",
+  "toVersion": "0.5.73",
   "shellChanged": false,
-  "patchSize": 446239,
-  "patchSha256": "b37ef14220dc8e71ee259e4f06cff03e45a03fce12cd27045b468b446b6f9408",
+  "patchSize": 436603,
+  "patchSha256": "91cd26ae358538d8f7d415c4f4d55baacc4c8523184aa3837d4c59b62956bab7",
   "files": [
     {
       "path": "preview/index.html",
-      "size": 1105609,
-      "sha256": "f2ea3cbc6e08ab9be41fb4ef29dfe6be27162c79e7b030495903bc31267d9039"
+      "size": 1105669,
+      "sha256": "90065c6b1c8d2fded8c094e571c45966550d7532385825137e0cbba8f1f46b35"
     },
     {
       "path": "preview/update-check.js",
       "size": 14545,
-      "sha256": "fdad63e233cd1c57647667c245ed19bf64a8bcf9c051248e3c04eeb7bd58b859"
-    },
-    {
-      "path": "preview/v191_worldfix.js",
-      "size": 26582,
-      "sha256": "5de5dec6ebe9ff73e091eedbd4f07dc57453ebde7bb10b6ee14eb23e294d9d6b"
+      "sha256": "b41cc1737c90dc5d048e7191e84924fa656b234f6555fe21d268ca9c7dbdc22f"
     },
     {
       "path": "preview/v193_groundsky.js",
-      "size": 6808,
-      "sha256": "bea75918ab46c46385d90d0904d12edc0947f0331b221a8e53aefaca95b7d7bb"
+      "size": 7590,
+      "sha256": "141f3a6d3360898fff57195f4714a664209f2ba13573c7dbf820ae3c649e0bdd"
     }
   ],
   "patchUrl": "https://gtake254.github.io/patch.zip"
