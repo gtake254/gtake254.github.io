@@ -4,8 +4,8 @@
   "cumulative": true,
   "maxFromVersion": "0.5.73",
   "shellChanged": false,
-  "patchSize": 495768,
-  "patchSha256": "1943e59563ad4abb91e3e25a95b4a7e03a1cc66ff70cd4d629ac235fdf0b6f9f",
+  "patchSize": 494847,
+  "patchSha256": "ec7adaef0b20bdd5a25a17892b3168cd641dac32e3bd6be7600443bd24fe1bfd",
   "patchUrl": "https://gtake254.github.io/patch.zip",
   "files": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "path": "preview/patch-updater.js",
-      "sha256": "836fdab22d16ec129b9a66431389da0c0e082b79bb287aedbca36d502be2f22b",
-      "size": 21626
+      "sha256": "31c4b97e1bc1528a94298c35b6688ce59d2465dc7175f4b50e8fca883dbe4fa6",
+      "size": 22753
     },
     {
       "path": "preview/v189_gait.js",
@@ -58,5 +58,11 @@
       "sha256": "76a7b9b72a299f9faadd184fc03c88f38146ed40ebbe16b21b3937d4fd9842c3",
       "size": 14705
     }
+  ],
+  "patchUrls": [
+    "https://gtake254.github.io/patch.zip",
+    "https://cdn.jsdelivr.net/gh/gtake254/gtake254.github.io@main/patch.zip",
+    "https://raw.githubusercontent.com/gtake254/gtake254.github.io/main/patch.zip",
+    "https://api.github.com/repos/gtake254/gtake254.github.io/contents/patch.zip?ref=main"
   ]
 }
