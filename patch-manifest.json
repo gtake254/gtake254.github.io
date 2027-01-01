@@ -4,13 +4,13 @@
   "cumulative": true,
   "maxFromVersion": "0.5.73",
   "shellChanged": false,
-  "patchSize": 494847,
-  "patchSha256": "ec7adaef0b20bdd5a25a17892b3168cd641dac32e3bd6be7600443bd24fe1bfd",
-  "patchUrl": "https://gtake254.github.io/patch.zip",
+  "patchSize": 496043,
+  "patchSha256": "1956476070cb562cc34b8d5cb03bda4a70dbe0e6e19e7b4b1b99e37e90da9255",
+  "patchUrl": "https://github.com/algorethmpwd/GTAKe-releases/releases/download/v0.5.74/patch.zip",
   "files": [
     {
       "path": "preview/index.html",
-      "sha256": "b067ce1490b3ecc9dc1169727adf33e5814ddbb953aa67d1c24c4dc8703ae551",
+      "sha256": "65731ebff1cc4f534346ddc05ccc04173aa489197a83ccdec3ff2fa5a5c07956",
       "size": 1108600
     },
     {
@@ -60,6 +60,7 @@
     }
   ],
   "patchUrls": [
+    "https://github.com/algorethmpwd/GTAKe-releases/releases/download/v0.5.74/patch.zip",
     "https://gtake254.github.io/patch.zip",
     "https://cdn.jsdelivr.net/gh/gtake254/gtake254.github.io@main/patch.zip",
     "https://raw.githubusercontent.com/gtake254/gtake254.github.io/main/patch.zip",
