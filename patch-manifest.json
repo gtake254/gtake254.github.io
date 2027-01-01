@@ -1,9 +1,11 @@
 {
-  "fromVersion": "0.5.73",
+  "fromVersion": "0.5.68",
   "toVersion": "0.5.74",
+  "cumulative": true,
+  "maxFromVersion": "0.5.73",
   "shellChanged": false,
-  "patchSize": 444221,
-  "patchSha256": "7fb58b105e2f4eba951da720f3717159f43eba8d367fad5c8370997bbc2c5a89",
+  "patchSize": 495768,
+  "patchSha256": "1943e59563ad4abb91e3e25a95b4a7e03a1cc66ff70cd4d629ac235fdf0b6f9f",
   "patchUrl": "https://gtake254.github.io/patch.zip",
   "files": [
     {
@@ -15,6 +17,36 @@
       "path": "preview/update-check.js",
       "sha256": "b45f9190b21e407cf4d92808861139fe85b1cd1686d9d3e30825b99ccba690f0",
       "size": 14545
+    },
+    {
+      "path": "preview/patch-updater.js",
+      "sha256": "836fdab22d16ec129b9a66431389da0c0e082b79bb287aedbca36d502be2f22b",
+      "size": 21626
+    },
+    {
+      "path": "preview/v189_gait.js",
+      "sha256": "a2791f88295647fc0490dc7fc0caf0112a3215f88155f462f9a6f8b6e5c955c9",
+      "size": 29497
+    },
+    {
+      "path": "preview/v190_visualfix.js",
+      "sha256": "dbf9f6c310013557744e8be43d98064cde709e727c754072203d39e2c78038ca",
+      "size": 22507
+    },
+    {
+      "path": "preview/v191_worldfix.js",
+      "sha256": "5de5dec6ebe9ff73e091eedbd4f07dc57453ebde7bb10b6ee14eb23e294d9d6b",
+      "size": 26582
+    },
+    {
+      "path": "preview/v192_visualqa.js",
+      "sha256": "3e46f056ca087fd6043aecde63fbfbfbad14b55c545d5d67f7599db5483f25d9",
+      "size": 40819
+    },
+    {
+      "path": "preview/v193_groundsky.js",
+      "sha256": "141f3a6d3360898fff57195f4714a664209f2ba13573c7dbf820ae3c649e0bdd",
+      "size": 7590
     },
     {
       "path": "preview/v194_camera.js",
