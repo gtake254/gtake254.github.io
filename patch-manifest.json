@@ -1,66 +1,49 @@
 {
-  "fromVersion": "0.5.68",
-  "toVersion": "0.5.74",
-  "cumulative": true,
-  "maxFromVersion": "0.5.73",
+  "fromVersion": "0.5.74",
+  "toVersion": "0.5.75",
   "shellChanged": false,
-  "patchSize": 496043,
-  "patchSha256": "1956476070cb562cc34b8d5cb03bda4a70dbe0e6e19e7b4b1b99e37e90da9255",
-  "patchUrl": "https://github.com/algorethmpwd/GTAKe-releases/releases/download/v0.5.74/patch.zip",
+  "patchSize": 463011,
+  "patchSha256": "a2782234f1c650bc403eaca1c5b7200b783e656eecc731c19e5a0473b3b6802e",
+  "patchUrl": "https://github.com/algorethmpwd/GTAKe-releases/releases/download/v0.5.75/patch.zip",
   "files": [
     {
       "path": "preview/index.html",
-      "sha256": "65731ebff1cc4f534346ddc05ccc04173aa489197a83ccdec3ff2fa5a5c07956",
-      "size": 1108600
+      "sha256": "726114ca5d9e96c2cbbffb5273f8dac8d8f103560df02cbc967cdcea001a68bc",
+      "size": 1109840
     },
     {
       "path": "preview/update-check.js",
-      "sha256": "b45f9190b21e407cf4d92808861139fe85b1cd1686d9d3e30825b99ccba690f0",
+      "sha256": "f1443c0dc7bfd0044f4bca19248dc274a59e1a35bb42fc17d9cc1d970cbf44f6",
       "size": 14545
     },
     {
-      "path": "preview/patch-updater.js",
-      "sha256": "31c4b97e1bc1528a94298c35b6688ce59d2465dc7175f4b50e8fca883dbe4fa6",
-      "size": 22753
+      "path": "preview/v66_camera.js",
+      "sha256": "fc070620c01906005175aa5fc514d43d18509208885d983d7a3b3ed3234cdfcc",
+      "size": 11388
     },
     {
-      "path": "preview/v189_gait.js",
-      "sha256": "a2791f88295647fc0490dc7fc0caf0112a3215f88155f462f9a6f8b6e5c955c9",
-      "size": 29497
+      "path": "preview/v182_emarkers.js",
+      "sha256": "52d914da308600f088a26ecc4e24f51dae7d5df93745f2650f2684a17fed93a1",
+      "size": 11122
     },
     {
-      "path": "preview/v190_visualfix.js",
-      "sha256": "dbf9f6c310013557744e8be43d98064cde709e727c754072203d39e2c78038ca",
-      "size": 22507
+      "path": "preview/v35_sunset.js",
+      "sha256": "511423e0c66a35fad718b047186116e6487767351a71da949292b52f2000b4a7",
+      "size": 10590
     },
     {
       "path": "preview/v191_worldfix.js",
-      "sha256": "5de5dec6ebe9ff73e091eedbd4f07dc57453ebde7bb10b6ee14eb23e294d9d6b",
-      "size": 26582
-    },
-    {
-      "path": "preview/v192_visualqa.js",
-      "sha256": "3e46f056ca087fd6043aecde63fbfbfbad14b55c545d5d67f7599db5483f25d9",
-      "size": 40819
-    },
-    {
-      "path": "preview/v193_groundsky.js",
-      "sha256": "141f3a6d3360898fff57195f4714a664209f2ba13573c7dbf820ae3c649e0bdd",
-      "size": 7590
-    },
-    {
-      "path": "preview/v194_camera.js",
-      "sha256": "b0130d35de94838c7d9838552abdd4847eaefd055e720b6b6469e8704748feaa",
-      "size": 10938
+      "sha256": "176fdf805d7f8d3d562462b4e783521587a0cbbaafe80b5870cf5ba11ef95354",
+      "size": 26652
     },
     {
       "path": "preview/v195_realism.js",
-      "sha256": "76a7b9b72a299f9faadd184fc03c88f38146ed40ebbe16b21b3937d4fd9842c3",
-      "size": 14705
+      "sha256": "08666d6375a27c6f51df7d6e65bdbbeedf418d08df9aafe7aa8b0a0370d37078",
+      "size": 14775
     }
   ],
   "patchUrls": [
-    "https://github.com/algorethmpwd/GTAKe-releases/releases/download/v0.5.74/patch.zip",
+    "https://github.com/algorethmpwd/GTAKe-releases/releases/download/v0.5.75/patch.zip",
     "https://gtake254.github.io/patch.zip",
     "https://cdn.jsdelivr.net/gh/gtake254/gtake254.github.io@main/patch.zip",
     "https://raw.githubusercontent.com/gtake254/gtake254.github.io/main/patch.zip",
